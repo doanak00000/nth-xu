@@ -89,11 +89,11 @@
  },
  "khadoan1608": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[1] LD",
   "bat_dau": "2026-11-29 11:00",
   "ket_thuc": "",
-  "gio": "10:36",
+  "gio": "11:24",
   "lenh": "mwukfmwa",
   "treo": "",
   "lenh_treo": "mwusn9ig",
@@ -103,7 +103,20 @@
   "treo_gio": false,
   "treo_ngay": "2026-11-12",
   "lenh_gio_treo": "mwd8i3xh",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "Chỉ Chỉi",
+    "luc": "11:16",
+    "loi": [
+     "mốc: 3/4"
+    ],
+    "treo": 8,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": false
+   }
+  ]
  },
  "myxinh1011": {
   "st": "",
