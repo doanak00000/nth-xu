@@ -328,7 +328,7 @@
  },
  "khadoan1011": {
   "st": "chay",
-  "nv": 5,
+  "nv": 6,
   "may": "[1] LD",
   "bat_dau": "2026-11-29 14:41",
   "ket_thuc": "",
@@ -390,6 +390,20 @@
      "hảo cảm: failed"
     ],
     "treo": 3,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "MyC00KKK",
+    "luc": "16:15",
+    "loi": [
+     "chụp ảnh: failed",
+     "mộng hoa lục: failed",
+     "lỗi hao_cam (không mở được bảng Hoạt động): failed"
+    ],
+    "treo": 6,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
