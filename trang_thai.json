@@ -169,11 +169,11 @@
   ]
  },
  "myxinh1011": {
-  "st": "chay",
-  "nv": 5,
-  "may": "[1] LD",
+  "st": "xong",
+  "nv": 6,
+  "may": "",
   "bat_dau": "2026-11-29 12:12",
-  "ket_thuc": "",
+  "ket_thuc": "2026-11-29 13:16",
   "gio": "12:33",
   "lenh": "mwsll840",
   "treo": "",
@@ -230,6 +230,16 @@
     "luc": "13:05",
     "loi": [],
     "treo": 5,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Võ Tắcc Thiên",
+    "luc": "13:16",
+    "loi": [],
+    "treo": 7,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
