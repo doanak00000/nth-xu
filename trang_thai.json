@@ -736,11 +736,11 @@
   ]
  },
  "doangia1608": {
-  "st": "chay",
-  "nv": 5,
-  "may": "[1] LD",
+  "st": "xong",
+  "nv": 6,
+  "may": "",
   "bat_dau": "2026-11-30 23:20",
-  "ket_thuc": "",
+  "ket_thuc": "2026-12-01 00:18",
   "gio": "23:38",
   "lenh": "mwp78sek",
   "treo": "",
@@ -795,6 +795,16 @@
    {
     "ten": "Doan Myy",
     "luc": "00:09",
+    "loi": [],
+    "treo": 4,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "NhữDinhY",
+    "luc": "00:18",
     "loi": [],
     "treo": 4,
     "treo_lai": null,
