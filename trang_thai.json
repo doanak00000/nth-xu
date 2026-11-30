@@ -547,15 +547,12 @@
    },
    {
     "ten": "SocAya",
-    "luc": "20:27",
-    "loi": [
-     "chụp ảnh: failed",
-     "mộng hoa lục: failed"
-    ],
-    "treo": 1,
+    "luc": "20:30",
+    "loi": [],
+    "treo": null,
     "treo_lai": null,
     "treo_lai_luc": "",
-    "het_to": true,
+    "het_to": false,
     "ke_day": false
    }
   ]
