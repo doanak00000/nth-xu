@@ -579,7 +579,7 @@
  },
  "doanmy1011": {
   "st": "chay",
-  "nv": 4,
+  "nv": 5,
   "may": "[1] LD",
   "bat_dau": "2026-11-30 20:57",
   "ket_thuc": "",
@@ -627,6 +627,16 @@
    {
     "ten": "MyCA",
     "luc": "21:41",
+    "loi": [],
+    "treo": 6,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "THẠCH Khả",
+    "luc": "21:53",
     "loi": [],
     "treo": 6,
     "treo_lai": null,
