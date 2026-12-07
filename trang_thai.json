@@ -1,7 +1,7 @@
 {
  "_tool": {
-  "chay": true,
-  "che_do": "thuong",
+  "chay": false,
+  "che_do": "",
   "lenh_start": ""
  },
  "khadoan1608": {
@@ -637,10 +637,10 @@
   ]
  },
  "maianh0000001": {
-  "st": "",
+  "st": "chay",
   "nv": 0,
-  "may": "",
-  "bat_dau": "2026-12-07 22:57",
+  "may": "[1] LD",
+  "bat_dau": "2026-12-07 22:59",
   "ket_thuc": "",
   "gio": "20:50",
   "lenh": "mxcvhehl",
