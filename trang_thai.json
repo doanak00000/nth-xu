@@ -322,7 +322,7 @@
  },
  "doangia1011": {
   "st": "chay",
-  "nv": 1,
+  "nv": 2,
   "may": "[1] LD",
   "bat_dau": "2026-12-07 15:16",
   "ket_thuc": "",
@@ -345,6 +345,21 @@
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": false,
+    "ke_day": false
+   },
+   {
+    "ten": "DoRy",
+    "luc": "16:12",
+    "loi": [
+     "chụp ảnh: failed",
+     "mộng hoa lục: failed",
+     "hảo cảm: failed",
+     "lỗi che_to (không vào được màn mua đá): failed"
+    ],
+    "treo": 4,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
     "ke_day": false
    }
   ]
