@@ -322,7 +322,7 @@
  },
  "doangia1011": {
   "st": "chay",
-  "nv": 1,
+  "nv": 2,
   "may": "[1] LD",
   "bat_dau": "2026-12-07 16:28",
   "ket_thuc": "",
@@ -362,6 +362,16 @@
     "luc": "16:39",
     "loi": [],
     "treo": 1,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "ChumChum",
+    "luc": "16:52",
+    "loi": [],
+    "treo": 7,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
