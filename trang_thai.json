@@ -350,16 +350,11 @@
    {
     "ten": "DoRy",
     "luc": "16:12",
-    "loi": [
-     "chụp ảnh: failed",
-     "mộng hoa lục: failed",
-     "hảo cảm: failed",
-     "lỗi che_to (không vào được màn mua đá): failed"
-    ],
-    "treo": 4,
+    "loi": [],
+    "treo": null,
     "treo_lai": null,
     "treo_lai_luc": "",
-    "het_to": true,
+    "het_to": false,
     "ke_day": false
    }
   ]
