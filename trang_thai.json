@@ -321,8 +321,8 @@
   ]
  },
  "doangia1011": {
-  "st": "loi",
-  "nv": 2,
+  "st": "",
+  "nv": 0,
   "may": "",
   "bat_dau": "2026-12-07 15:16",
   "ket_thuc": "2026-12-07 16:14",
@@ -359,24 +359,6 @@
    }
   ]
  },
- "myxinh1011": {
-  "st": "",
-  "nv": 0,
-  "may": "",
-  "bat_dau": "2026-11-30 12:48",
-  "ket_thuc": "2026-11-30 14:05",
-  "gio": "22:15",
-  "lenh": "mxd1do1o",
-  "treo": "",
-  "lenh_treo": "mvz0hyln",
-  "da": "tuyet",
-  "lenh_da": "mwkydj6f",
-  "gio_treo": "",
-  "treo_gio": false,
-  "treo_ngay": "",
-  "lenh_gio_treo": "",
-  "nhan_vat": []
- },
  "doanmy1011": {
   "st": "",
   "nv": 0,
@@ -393,24 +375,6 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "mwn2wslm",
-  "nhan_vat": []
- },
- "doanmy1608": {
-  "st": "",
-  "nv": 0,
-  "may": "",
-  "bat_dau": "2026-11-30 22:17",
-  "ket_thuc": "2026-11-30 23:18",
-  "gio": "19:45",
-  "lenh": "mxcvh36n",
-  "treo": "",
-  "lenh_treo": "",
-  "da": "tuyet",
-  "lenh_da": "mwkycyv2",
-  "gio_treo": "",
-  "treo_gio": false,
-  "treo_ngay": "",
-  "lenh_gio_treo": "",
   "nhan_vat": []
  },
  "doangia1608": {
@@ -449,6 +413,24 @@
   "lenh_gio_treo": "",
   "nhan_vat": []
  },
+ "doanmy1608": {
+  "st": "",
+  "nv": 0,
+  "may": "",
+  "bat_dau": "2026-11-30 22:17",
+  "ket_thuc": "2026-11-30 23:18",
+  "gio": "19:45",
+  "lenh": "mxcvh36n",
+  "treo": "",
+  "lenh_treo": "",
+  "da": "tuyet",
+  "lenh_da": "mwkycyv2",
+  "gio_treo": "",
+  "treo_gio": false,
+  "treo_ngay": "",
+  "lenh_gio_treo": "",
+  "nhan_vat": []
+ },
  "maianh0000001": {
   "st": "",
   "nv": 0,
@@ -465,6 +447,24 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "mwq0iwcj",
+  "nhan_vat": []
+ },
+ "myxinh1011": {
+  "st": "",
+  "nv": 0,
+  "may": "",
+  "bat_dau": "2026-11-30 12:48",
+  "ket_thuc": "2026-11-30 14:05",
+  "gio": "22:15",
+  "lenh": "mxd1do1o",
+  "treo": "",
+  "lenh_treo": "mvz0hyln",
+  "da": "tuyet",
+  "lenh_da": "mwkydj6f",
+  "gio_treo": "",
+  "treo_gio": false,
+  "treo_ngay": "",
+  "lenh_gio_treo": "",
   "nhan_vat": []
  }
 }
