@@ -163,11 +163,11 @@
   ]
  },
  "mylu1108": {
-  "st": "chay",
-  "nv": 5,
-  "may": "[1] LD",
+  "st": "xong",
+  "nv": 6,
+  "may": "",
   "bat_dau": "2026-12-08 11:41",
-  "ket_thuc": "",
+  "ket_thuc": "2026-12-08 12:50",
   "gio": "12:01",
   "lenh": "mxcmo5bp",
   "treo": "",
@@ -224,6 +224,16 @@
     "luc": "12:39",
     "loi": [],
     "treo": 5,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Sư Tán",
+    "luc": "12:50",
+    "loi": [],
+    "treo": 7,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
