@@ -561,7 +561,7 @@
  },
  "mytre1011": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[1] LD",
   "bat_dau": "2026-12-08 20:53",
   "ket_thuc": "",
@@ -575,7 +575,20 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "Cúc Mị Nhất",
+    "luc": "21:10",
+    "loi": [
+     "chụp ảnh: failed"
+    ],
+    "treo": 5,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   }
+  ]
  },
  "doanmy1608": {
   "st": "",
