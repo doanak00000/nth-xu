@@ -430,7 +430,7 @@
  },
  "myxinh1011": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[1] LD",
   "bat_dau": "2026-12-08 14:16",
   "ket_thuc": "",
@@ -444,6 +444,17 @@
   "treo_gio": true,
   "treo_ngay": "",
   "lenh_gio_treo": "mxe53ych",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "Nguy AnhLạc",
+    "luc": "14:25",
+    "loi": [],
+    "treo": 0,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": true
+   }
+  ]
  }
 }
