@@ -166,7 +166,7 @@
  },
  "mylu1108": {
   "st": "chay",
-  "nv": 2,
+  "nv": 3,
   "may": "[1] LD",
   "bat_dau": "2026-12-09 12:01",
   "ket_thuc": "",
@@ -194,6 +194,16 @@
    {
     "ten": "BệuBảnhBao",
     "luc": "12:22",
+    "loi": [],
+    "treo": 7,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Mây Tán",
+    "luc": "12:32",
     "loi": [],
     "treo": 7,
     "treo_lai": null,
