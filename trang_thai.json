@@ -324,7 +324,7 @@
  },
  "myxinh1011": {
   "st": "chay",
-  "nv": 5,
+  "nv": 6,
   "may": "[1] LD",
   "bat_dau": "2026-12-09 14:33",
   "ket_thuc": "",
@@ -382,6 +382,16 @@
    {
     "ten": "Chân Hoàn",
     "luc": "15:26",
+    "loi": [],
+    "treo": 8,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": false
+   },
+   {
+    "ten": "TùHy TháiHậu",
+    "luc": "15:36",
     "loi": [],
     "treo": 8,
     "treo_lai": null,
