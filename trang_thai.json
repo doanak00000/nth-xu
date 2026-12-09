@@ -245,11 +245,11 @@
  },
  "mytre1608": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[1] LD",
   "bat_dau": "2026-12-09 13:20",
   "ket_thuc": "",
-  "gio": "13:19",
+  "gio": "13:40",
   "lenh": "mxe51mwi",
   "treo": "",
   "lenh_treo": "mwk3rhfh",
@@ -259,7 +259,18 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "IGGY",
+    "luc": "13:32",
+    "loi": [],
+    "treo": 8,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": false
+   }
+  ]
  },
  "myxinh1011": {
   "st": "",
