@@ -211,7 +211,7 @@
  },
  "myxinh1011": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[1] LD",
   "bat_dau": "2026-12-10 14:52",
   "ket_thuc": "",
@@ -225,7 +225,18 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "mxee2z5p",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "Nguy AnhLạc",
+    "luc": "15:01",
+    "loi": [],
+    "treo": 4,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   }
+  ]
  },
  "doangia1011": {
   "st": "",
