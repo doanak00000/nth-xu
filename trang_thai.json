@@ -700,11 +700,11 @@
  },
  "maianh0000001": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[1] LD",
   "bat_dau": "2026-12-11 01:09",
   "ket_thuc": "",
-  "gio": "00:34",
+  "gio": "01:30",
   "lenh": "mxcvhehl",
   "treo": "",
   "lenh_treo": "mwm5h35c",
@@ -714,6 +714,21 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "mwq0iwcj",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "ThanhVững",
+    "luc": "01:22",
+    "loi": [
+     "chụp ảnh: failed",
+     "mộng hoa lục: failed",
+     "lỗi hao_cam (không mở được bảng Hoạt động): failed"
+    ],
+    "treo": 8,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": false
+   }
+  ]
  }
 }
