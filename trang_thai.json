@@ -716,11 +716,11 @@
   ]
  },
  "mytre1011": {
-  "st": "chay",
-  "nv": 5,
-  "may": "[1] LD",
+  "st": "xong",
+  "nv": 6,
+  "may": "",
   "bat_dau": "2026-12-11 23:10",
-  "ket_thuc": "",
+  "ket_thuc": "2026-12-12 00:17",
   "gio": "23:30",
   "lenh": "",
   "treo": "",
@@ -777,6 +777,16 @@
     "luc": "00:06",
     "loi": [],
     "treo": 4,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Đăng Khả Lục",
+    "luc": "00:17",
+    "loi": [],
+    "treo": 5,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
