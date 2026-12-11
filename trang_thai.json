@@ -559,7 +559,7 @@
  },
  "maianh0000001": {
   "st": "chay",
-  "nv": 5,
+  "nv": 6,
   "may": "[1] LD",
   "bat_dau": "2026-12-11 20:30",
   "ket_thuc": "",
@@ -617,6 +617,16 @@
    {
     "ten": "DiêmBảoKỳ",
     "luc": "21:14",
+    "loi": [],
+    "treo": 1,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "LộcXuânNam",
+    "luc": "21:22",
     "loi": [],
     "treo": 1,
     "treo_lai": null,
