@@ -616,13 +616,13 @@
    },
    {
     "ten": "THẠCH Khả",
-    "luc": "20:33",
+    "luc": "20:45",
     "loi": [],
-    "treo": 5,
+    "treo": null,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": false,
-    "ke_day": true
+    "ke_day": false
    }
   ]
  },
