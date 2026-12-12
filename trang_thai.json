@@ -717,7 +717,7 @@
  },
  "mytre1011": {
   "st": "chay",
-  "nv": 3,
+  "nv": 4,
   "may": "[1] LD",
   "bat_dau": "2026-12-12 23:38",
   "ket_thuc": "",
@@ -757,6 +757,16 @@
     "luc": "00:07",
     "loi": [],
     "treo": 7,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Lý Lâm Tứ",
+    "luc": "00:17",
+    "loi": [],
+    "treo": 6,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
