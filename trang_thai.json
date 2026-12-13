@@ -1,7 +1,7 @@
 {
  "_tool": {
-  "chay": true,
-  "che_do": "thuong",
+  "chay": false,
+  "che_do": "",
   "lenh_start": ""
  },
  "maianh0000001": {
@@ -343,77 +343,6 @@
    }
   ]
  },
- "myxinh1011": {
-  "st": "xong",
-  "nv": 6,
-  "may": "",
-  "bat_dau": "2026-12-13 17:56",
-  "ket_thuc": "2026-12-13 19:04",
-  "gio": "18:13",
-  "lenh": "mxe5244y",
-  "treo": "",
-  "lenh_treo": "mxe53c83",
-  "da": "tuyet",
-  "lenh_da": "mwkydj6f",
-  "gio_treo": "14:50",
-  "treo_gio": false,
-  "treo_ngay": "",
-  "lenh_gio_treo": "mxee2z5p",
-  "nhan_vat": [
-   {
-    "ten": "Hoa Phi",
-    "luc": "18:14",
-    "loi": [],
-    "treo": 2,
-    "treo_lai": null,
-    "treo_lai_luc": "",
-    "het_to": true,
-    "ke_day": false
-   },
-   {
-    "ten": "Võ Tắcc Thiên",
-    "luc": "18:26",
-    "loi": [
-     "nghề nghiệp: failed"
-    ],
-    "treo": 3,
-    "treo_lai": null,
-    "treo_lai_luc": "",
-    "het_to": true,
-    "ke_day": false
-   },
-   {
-    "ten": "Hoàngg Hậu",
-    "luc": "18:38",
-    "loi": [],
-    "treo": 6,
-    "treo_lai": null,
-    "treo_lai_luc": "",
-    "het_to": true,
-    "ke_day": false
-   },
-   {
-    "ten": "Chân Hoàn",
-    "luc": "18:52",
-    "loi": [],
-    "treo": 8,
-    "treo_lai": null,
-    "treo_lai_luc": "",
-    "het_to": false,
-    "ke_day": false
-   },
-   {
-    "ten": "TừHy TháiHậu",
-    "luc": "19:04",
-    "loi": [],
-    "treo": 4,
-    "treo_lai": null,
-    "treo_lai_luc": "",
-    "het_to": true,
-    "ke_day": false
-   }
-  ]
- },
  "mytre1608": {
   "st": "xong",
   "nv": 6,
@@ -502,6 +431,77 @@
    }
   ]
  },
+ "myxinh1011": {
+  "st": "xong",
+  "nv": 6,
+  "may": "",
+  "bat_dau": "2026-12-13 17:56",
+  "ket_thuc": "2026-12-13 19:04",
+  "gio": "18:13",
+  "lenh": "mxe5244y",
+  "treo": "",
+  "lenh_treo": "mxe53c83",
+  "da": "tuyet",
+  "lenh_da": "mwkydj6f",
+  "gio_treo": "14:50",
+  "treo_gio": false,
+  "treo_ngay": "",
+  "lenh_gio_treo": "mxee2z5p",
+  "nhan_vat": [
+   {
+    "ten": "Hoa Phi",
+    "luc": "18:14",
+    "loi": [],
+    "treo": 2,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Võ Tắcc Thiên",
+    "luc": "18:26",
+    "loi": [
+     "nghề nghiệp: failed"
+    ],
+    "treo": 3,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Hoàngg Hậu",
+    "luc": "18:38",
+    "loi": [],
+    "treo": 6,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Chân Hoàn",
+    "luc": "18:52",
+    "loi": [],
+    "treo": 8,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": false
+   },
+   {
+    "ten": "TừHy TháiHậu",
+    "luc": "19:04",
+    "loi": [],
+    "treo": 4,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   }
+  ]
+ },
  "doanmy1608": {
   "st": "xong",
   "nv": 6,
@@ -581,6 +581,24 @@
    }
   ]
  },
+ "doanmy1011": {
+  "st": "",
+  "nv": 0,
+  "may": "",
+  "bat_dau": "2026-12-12 19:42",
+  "ket_thuc": "2026-12-12 21:41",
+  "gio": "20:00",
+  "lenh": "mxjq8e26",
+  "treo": "",
+  "lenh_treo": "mvoxl8i7",
+  "da": "tuyet",
+  "lenh_da": "mwkychqa",
+  "gio_treo": "12:03",
+  "treo_gio": false,
+  "treo_ngay": "",
+  "lenh_gio_treo": "mwn2wslm",
+  "nhan_vat": []
+ },
  "doangia1011": {
   "st": "chay",
   "nv": 4,
@@ -639,24 +657,6 @@
     "ke_day": false
    }
   ]
- },
- "doanmy1011": {
-  "st": "",
-  "nv": 0,
-  "may": "",
-  "bat_dau": "2026-12-12 19:42",
-  "ket_thuc": "2026-12-12 21:41",
-  "gio": "20:00",
-  "lenh": "mxjq8e26",
-  "treo": "",
-  "lenh_treo": "mvoxl8i7",
-  "da": "tuyet",
-  "lenh_da": "mwkychqa",
-  "gio_treo": "12:03",
-  "treo_gio": false,
-  "treo_ngay": "",
-  "lenh_gio_treo": "mwn2wslm",
-  "nhan_vat": []
  },
  "doangia1608": {
   "st": "",
