@@ -361,16 +361,6 @@
   "lenh_gio_treo": "mxee2z5p",
   "nhan_vat": [
    {
-    "ten": "nv1",
-    "luc": "18:05",
-    "loi": [],
-    "treo": 5,
-    "treo_lai": null,
-    "treo_lai_luc": "",
-    "het_to": true,
-    "ke_day": false
-   },
-   {
     "ten": "Hoa Phi",
     "luc": "18:14",
     "loi": [],
