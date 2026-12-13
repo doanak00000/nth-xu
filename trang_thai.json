@@ -253,7 +253,7 @@
  },
  "mytre1608": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[1] LD",
   "bat_dau": "2026-12-13 16:21",
   "ket_thuc": "",
@@ -267,7 +267,21 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "IGGY",
+    "luc": "16:36",
+    "loi": [
+     "roll: 0/4",
+     "lỗi nhan_moc_hoat_dong (nhan_moc_hoat_dong: không ở trang Thanh Nhai Thư): failed"
+    ],
+    "treo": 8,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": false
+   }
+  ]
  },
  "mylu1108": {
   "st": "xong",
