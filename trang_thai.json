@@ -253,7 +253,7 @@
  },
  "mylu1108": {
   "st": "chay",
-  "nv": 1,
+  "nv": 2,
   "may": "[1] LD",
   "bat_dau": "2026-12-13 14:25",
   "ket_thuc": "",
@@ -281,6 +281,20 @@
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": false,
+    "ke_day": false
+   },
+   {
+    "ten": "BệuBảnhBao",
+    "luc": "15:08",
+    "loi": [
+     "chụp ảnh: failed",
+     "mộng hoa lục: failed",
+     "lỗi hao_cam (không mở được bảng Hoạt động): failed"
+    ],
+    "treo": 4,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
     "ke_day": false
    }
   ]
