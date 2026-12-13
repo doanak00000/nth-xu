@@ -504,7 +504,7 @@
  },
  "doanmy1608": {
   "st": "chay",
-  "nv": 4,
+  "nv": 5,
   "may": "[1] LD",
   "bat_dau": "2026-12-13 19:05",
   "ket_thuc": "",
@@ -552,6 +552,16 @@
    {
     "ten": "Stylist Mỹ",
     "luc": "19:42",
+    "loi": [],
+    "treo": 1,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Chỉ Hồng",
+    "luc": "19:54",
     "loi": [],
     "treo": 1,
     "treo_lai": null,
