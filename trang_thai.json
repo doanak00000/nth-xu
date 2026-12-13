@@ -601,7 +601,7 @@
  },
  "doangia1011": {
   "st": "chay",
-  "nv": 4,
+  "nv": 5,
   "may": "[1] LD",
   "bat_dau": "2026-12-13 20:10",
   "ket_thuc": "",
@@ -651,6 +651,18 @@
     "luc": "21:04",
     "loi": [],
     "treo": 6,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "MARLIN",
+    "luc": "21:25",
+    "loi": [
+     "lỗi che_to (không vào được màn mua đá): failed"
+    ],
+    "treo": 7,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
