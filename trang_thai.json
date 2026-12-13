@@ -271,7 +271,7 @@
  },
  "mylu1108": {
   "st": "chay",
-  "nv": 5,
+  "nv": 6,
   "may": "[1] LD",
   "bat_dau": "2026-12-13 14:25",
   "ket_thuc": "",
@@ -343,6 +343,20 @@
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": false,
+    "ke_day": false
+   },
+   {
+    "ten": "Sư Tán",
+    "luc": "16:19",
+    "loi": [
+     "chụp ảnh: failed",
+     "hảo cảm: failed",
+     "lỗi che_to (không vào được màn mua đá): failed"
+    ],
+    "treo": 0,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
     "ke_day": false
    }
   ]
