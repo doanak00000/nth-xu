@@ -164,7 +164,7 @@
  },
  "khadoan1608": {
   "st": "chay",
-  "nv": 4,
+  "nv": 5,
   "may": "[1] LD",
   "bat_dau": "2026-12-14 12:43",
   "ket_thuc": "",
@@ -215,6 +215,16 @@
     "loi": [
      "nghề nghiệp: failed"
     ],
+    "treo": 5,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Tỡ Đại Đế",
+    "luc": "13:46",
+    "loi": [],
     "treo": 5,
     "treo_lai": null,
     "treo_lai_luc": "",
