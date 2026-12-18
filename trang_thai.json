@@ -559,7 +559,7 @@
  },
  "myxinh1011": {
   "st": "chay",
-  "nv": 5,
+  "nv": 6,
   "may": "[1] LD",
   "bat_dau": "2026-12-18 20:50",
   "ket_thuc": "",
@@ -620,6 +620,16 @@
     "loi": [
      "nghề nghiệp: failed"
     ],
+    "treo": 3,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Võ Tắcc Thiên",
+    "luc": "22:08",
+    "loi": [],
     "treo": 3,
     "treo_lai": null,
     "treo_lai_luc": "",
