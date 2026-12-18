@@ -242,11 +242,11 @@
   ]
  },
  "khadoan1011": {
-  "st": "chay",
+  "st": "xong",
   "nv": 6,
-  "may": "[1] LD",
+  "may": "",
   "bat_dau": "2026-12-18 15:36",
-  "ket_thuc": "",
+  "ket_thuc": "2026-12-18 16:55",
   "gio": "15:57",
   "lenh": "mxid380b",
   "treo": "",
@@ -321,11 +321,11 @@
   ]
  },
  "mytre1011": {
-  "st": "",
+  "st": "chay",
   "nv": 0,
-  "may": "",
-  "bat_dau": "2026-12-17 16:29",
-  "ket_thuc": "2026-12-17 17:31",
+  "may": "[1] LD",
+  "bat_dau": "2026-12-18 16:55",
+  "ket_thuc": "",
   "gio": "16:47",
   "lenh": "mxmkspex",
   "treo": "",
