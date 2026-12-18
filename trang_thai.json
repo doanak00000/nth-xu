@@ -719,11 +719,11 @@
  },
  "doanmy1011": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[1] LD",
   "bat_dau": "2026-12-18 23:25",
   "ket_thuc": "",
-  "gio": "23:17",
+  "gio": "23:49",
   "lenh": "mxjq8e26",
   "treo": "",
   "lenh_treo": "mvoxl8i7",
@@ -733,7 +733,18 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "mwn2wslm",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "YumiCa",
+    "luc": "23:41",
+    "loi": [],
+    "treo": 8,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": false
+   }
+  ]
  },
  "doangia1608": {
   "st": "",
