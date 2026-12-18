@@ -164,7 +164,7 @@
  },
  "khadoan1608": {
   "st": "chay",
-  "nv": 5,
+  "nv": 6,
   "may": "[1] LD",
   "bat_dau": "2026-12-18 14:24",
   "ket_thuc": "",
@@ -222,6 +222,16 @@
    {
     "ten": "Tố Đại Đế",
     "luc": "15:21",
+    "loi": [],
+    "treo": 7,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Chỉ Chỉi",
+    "luc": "15:34",
     "loi": [],
     "treo": 7,
     "treo_lai": null,
