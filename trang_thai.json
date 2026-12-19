@@ -6,7 +6,7 @@
  },
  "doangia1608": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[1] LD",
   "bat_dau": "2026-12-19 10:08",
   "ket_thuc": "",
@@ -20,7 +20,18 @@
   "treo_gio": false,
   "treo_ngay": "2026-11-16",
   "lenh_gio_treo": "mwitq1e2",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "TrânCẩm",
+    "luc": "10:15",
+    "loi": [],
+    "treo": 0,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": true
+   }
+  ]
  },
  "doanmy1608": {
   "st": "",
