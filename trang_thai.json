@@ -164,7 +164,7 @@
  },
  "maianh0000001": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[1] LD",
   "bat_dau": "2026-12-19 13:20",
   "ket_thuc": "",
@@ -178,7 +178,21 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "mwq0iwcj",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "ThanhVững",
+    "luc": "13:33",
+    "loi": [
+     "mộng hoa lục: failed",
+     "lỗi hao_cam (không mở được bảng Hoạt động): failed"
+    ],
+    "treo": 8,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": false
+   }
+  ]
  },
  "khadoan1608": {
   "st": "",
