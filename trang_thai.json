@@ -166,7 +166,7 @@
  },
  "doanmy1608": {
   "st": "chay",
-  "nv": 4,
+  "nv": 5,
   "may": "[1] LD",
   "bat_dau": "2026-12-20 11:56",
   "ket_thuc": "",
@@ -214,6 +214,16 @@
    {
     "ten": "WHITE",
     "luc": "12:42",
+    "loi": [],
+    "treo": 5,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Chỉ Hồng",
+    "luc": "12:53",
     "loi": [],
     "treo": 5,
     "treo_lai": null,
