@@ -561,7 +561,7 @@
  },
  "mylu1108": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[1] LD",
   "bat_dau": "2026-12-20 18:49",
   "ket_thuc": "",
@@ -575,7 +575,18 @@
   "treo_gio": false,
   "treo_ngay": "2026-11-22",
   "lenh_gio_treo": "mwrm0hl0",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "Y Tán",
+    "luc": "19:00",
+    "loi": [],
+    "treo": 7,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   }
+  ]
  },
  "mytre1608": {
   "st": "",
