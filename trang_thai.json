@@ -403,7 +403,7 @@
  },
  "khadoan1011": {
   "st": "chay",
-  "nv": 5,
+  "nv": 6,
   "may": "[1] LD",
   "bat_dau": "2026-12-20 16:17",
   "ket_thuc": "",
@@ -463,6 +463,16 @@
     "luc": "17:18",
     "loi": [],
     "treo": 7,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Tiểu Trù",
+    "luc": "17:27",
+    "loi": [],
+    "treo": 4,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
