@@ -1,13 +1,13 @@
 {
  "_tool": {
-  "chay": false,
-  "che_do": "",
+  "chay": true,
+  "che_do": "thuong",
   "lenh_start": ""
  },
  "myxinh1608": {
-  "st": "chay",
+  "st": "do",
   "nv": 5,
-  "may": "[1] LD",
+  "may": "",
   "bat_dau": "2026-12-20 09:38",
   "ket_thuc": "",
   "gio": "09:53",
