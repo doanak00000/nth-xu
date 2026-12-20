@@ -800,7 +800,7 @@
  },
  "doangia1011": {
   "st": "chay",
-  "nv": 5,
+  "nv": 6,
   "may": "[1] LD",
   "bat_dau": "2026-12-20 22:49",
   "ket_thuc": "",
@@ -863,6 +863,18 @@
     "luc": "23:45",
     "loi": [],
     "treo": 6,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Dolia Babie",
+    "luc": "23:55",
+    "loi": [
+     "nghề nghiệp: failed"
+    ],
+    "treo": 4,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
