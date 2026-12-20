@@ -482,7 +482,7 @@
  },
  "mytre1011": {
   "st": "chay",
-  "nv": 3,
+  "nv": 4,
   "may": "[1] LD",
   "bat_dau": "2026-12-20 17:33",
   "ket_thuc": "",
@@ -520,6 +520,16 @@
    {
     "ten": "Cao Khả Tam",
     "luc": "18:03",
+    "loi": [],
+    "treo": 5,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Lý Lâm Tứ",
+    "luc": "18:13",
     "loi": [],
     "treo": 5,
     "treo_lai": null,
