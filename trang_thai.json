@@ -6,7 +6,7 @@
  },
  "myxinh1608": {
   "st": "chay",
-  "nv": 4,
+  "nv": 5,
   "may": "[1] LD",
   "bat_dau": "2026-12-20 09:38",
   "ket_thuc": "",
@@ -56,6 +56,16 @@
    {
     "ten": "Need U",
     "luc": "10:08",
+    "loi": [],
+    "treo": 0,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": true
+   },
+   {
+    "ten": "Kiss U",
+    "luc": "10:15",
     "loi": [],
     "treo": 0,
     "treo_lai": null,
