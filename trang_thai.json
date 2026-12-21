@@ -405,7 +405,7 @@
  },
  "khadoan1011": {
   "st": "chay",
-  "nv": 3,
+  "nv": 4,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-21 17:23",
   "ket_thuc": "",
@@ -457,6 +457,20 @@
      "mốc: 3/4"
     ],
     "treo": 6,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "ChaserBÊP",
+    "luc": "18:06",
+    "loi": [
+     "mộng hoa lục: failed",
+     "roll: 3/4",
+     "mốc: 3/4"
+    ],
+    "treo": 5,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
