@@ -1,13 +1,13 @@
 {
  "_tool": {
-  "chay": false,
-  "che_do": "",
+  "chay": true,
+  "che_do": "thuong",
   "lenh_start": ""
  },
  "myxinh1608": {
-  "st": "do",
+  "st": "chay",
   "nv": 5,
-  "may": "",
+  "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-21 09:53",
   "ket_thuc": "",
   "gio": "10:11",
