@@ -504,7 +504,7 @@
  },
  "mytre1011": {
   "st": "chay",
-  "nv": 1,
+  "nv": 2,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-21 18:30",
   "ket_thuc": "",
@@ -523,6 +523,20 @@
     "ten": "Cúc Mị Nhất",
     "luc": "18:39",
     "loi": [],
+    "treo": 5,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Lâm Doan Nhị",
+    "luc": "18:49",
+    "loi": [
+     "mộng hoa lục: failed",
+     "roll: 3/4",
+     "mốc: 3/4"
+    ],
     "treo": 5,
     "treo_lai": null,
     "treo_lai_luc": "",
