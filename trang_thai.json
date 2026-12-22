@@ -1,8 +1,26 @@
 {
  "_tool": {
-  "chay": false,
-  "che_do": "",
+  "chay": true,
+  "che_do": "thuong",
   "lenh_start": ""
+ },
+ "doanmy1011": {
+  "st": "",
+  "nv": 0,
+  "may": "",
+  "bat_dau": "2026-12-22 00:29",
+  "ket_thuc": "2026-12-22 01:15",
+  "gio": "08:53",
+  "lenh": "mxjq8e26",
+  "treo": "",
+  "lenh_treo": "mvoxl8i7",
+  "da": "tuyet",
+  "lenh_da": "mwkychqa",
+  "gio_treo": "12:03",
+  "treo_gio": false,
+  "treo_ngay": "",
+  "lenh_gio_treo": "mwn2wslm",
+  "nhan_vat": []
  },
  "myxinh1608": {
   "st": "",
@@ -200,24 +218,6 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "",
-  "nhan_vat": []
- },
- "doanmy1011": {
-  "st": "",
-  "nv": 0,
-  "may": "",
-  "bat_dau": "2026-12-22 00:29",
-  "ket_thuc": "2026-12-22 01:15",
-  "gio": "08:53",
-  "lenh": "mxjq8e26",
-  "treo": "",
-  "lenh_treo": "mvoxl8i7",
-  "da": "tuyet",
-  "lenh_da": "mwkychqa",
-  "gio_treo": "12:03",
-  "treo_gio": false,
-  "treo_ngay": "",
-  "lenh_gio_treo": "mwn2wslm",
   "nhan_vat": []
  }
 }
