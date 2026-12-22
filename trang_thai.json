@@ -401,7 +401,7 @@
  },
  "khadoan1608": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-22 16:47",
   "ket_thuc": "",
@@ -415,7 +415,22 @@
   "treo_gio": false,
   "treo_ngay": "2026-11-12",
   "lenh_gio_treo": "mwd8i3xh",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "May Mạc",
+    "luc": "17:04",
+    "loi": [
+     "hảo cảm: failed",
+     "roll: 1/4",
+     "lỗi nhan_moc_hoat_dong (nhan_moc_hoat_dong: không ở trang Thanh Nhai Thư): failed"
+    ],
+    "treo": 0,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   }
+  ]
  },
  "khadoan1011": {
   "st": "",
