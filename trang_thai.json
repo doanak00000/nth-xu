@@ -472,10 +472,28 @@
    }
   ]
  },
+ "mytre1011": {
+  "st": "",
+  "nv": 0,
+  "may": "",
+  "bat_dau": "2026-12-21 18:30",
+  "ket_thuc": "2026-12-21 19:26",
+  "gio": "18:47",
+  "lenh": "mxmkspex",
+  "treo": "",
+  "lenh_treo": "",
+  "da": "tuyet",
+  "lenh_da": "",
+  "gio_treo": "",
+  "treo_gio": false,
+  "treo_ngay": "",
+  "lenh_gio_treo": "",
+  "nhan_vat": []
+ },
  "khadoan1011": {
-  "st": "chay",
+  "st": "do",
   "nv": 4,
-  "may": "[MuMu 1] Android Device-1",
+  "may": "",
   "bat_dau": "2026-12-22 19:26",
   "ket_thuc": "",
   "gio": "19:45",
@@ -530,24 +548,6 @@
     "ke_day": false
    }
   ]
- },
- "mytre1011": {
-  "st": "",
-  "nv": 0,
-  "may": "",
-  "bat_dau": "2026-12-21 18:30",
-  "ket_thuc": "2026-12-21 19:26",
-  "gio": "18:47",
-  "lenh": "mxmkspex",
-  "treo": "",
-  "lenh_treo": "",
-  "da": "tuyet",
-  "lenh_da": "",
-  "gio_treo": "",
-  "treo_gio": false,
-  "treo_ngay": "",
-  "lenh_gio_treo": "",
-  "nhan_vat": []
  },
  "mylu1108": {
   "st": "",
