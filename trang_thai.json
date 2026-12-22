@@ -474,7 +474,7 @@
  },
  "mytre1011": {
   "st": "chay",
-  "nv": 2,
+  "nv": 3,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-22 20:58",
   "ket_thuc": "",
@@ -504,6 +504,16 @@
     "luc": "21:19",
     "loi": [],
     "treo": 7,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Lý Lâm Tứ",
+    "luc": "21:34",
+    "loi": [],
+    "treo": 6,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
