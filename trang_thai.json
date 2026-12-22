@@ -634,7 +634,7 @@
  },
  "myxinh1011": {
   "st": "chay",
-  "nv": 4,
+  "nv": 5,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-23 00:29",
   "ket_thuc": "",
@@ -682,6 +682,16 @@
    {
     "ten": "Hoa Phi",
     "luc": "01:00",
+    "loi": [],
+    "treo": 2,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Võ Tắcc Thiên",
+    "luc": "01:07",
     "loi": [],
     "treo": 2,
     "treo_lai": null,
