@@ -474,7 +474,7 @@
  },
  "mytre1011": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-22 20:58",
   "ket_thuc": "",
@@ -488,7 +488,18 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "Cúc Mị Nhất",
+    "luc": "21:08",
+    "loi": [],
+    "treo": 7,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   }
+  ]
  },
  "khadoan1011": {
   "st": "xong",
