@@ -634,7 +634,7 @@
  },
  "myxinh1011": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-23 00:29",
   "ket_thuc": "",
@@ -648,7 +648,18 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "mxee2z5p",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "Hoàngg Hậu",
+    "luc": "00:38",
+    "loi": [],
+    "treo": 6,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   }
+  ]
  },
  "mylu1108": {
   "st": "xong",
