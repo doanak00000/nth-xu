@@ -400,11 +400,11 @@
   ]
  },
  "khadoan1608": {
-  "st": "chay",
+  "st": "xong",
   "nv": 6,
-  "may": "[MuMu 1] Android Device-1",
+  "may": "",
   "bat_dau": "2026-12-22 16:47",
-  "ket_thuc": "",
+  "ket_thuc": "2026-12-22 18:19",
   "gio": "17:12",
   "lenh": "mxid7stw",
   "treo": "",
@@ -453,16 +453,6 @@
    {
     "ten": "Tố Đại Đế",
     "luc": "18:01",
-    "loi": [],
-    "treo": 8,
-    "treo_lai": null,
-    "treo_lai_luc": "",
-    "het_to": false,
-    "ke_day": false
-   },
-   {
-    "ten": "nv5",
-    "luc": "18:12",
     "loi": [],
     "treo": 8,
     "treo_lai": null,
