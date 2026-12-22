@@ -164,7 +164,7 @@
  },
  "doangia1608": {
   "st": "chay",
-  "nv": 5,
+  "nv": 6,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-22 11:36",
   "ket_thuc": "",
@@ -224,6 +224,16 @@
     "luc": "12:25",
     "loi": [],
     "treo": 7,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "TràChiHy",
+    "luc": "12:34",
+    "loi": [],
+    "treo": 6,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
