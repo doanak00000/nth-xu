@@ -401,7 +401,7 @@
  },
  "maianh0000001": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-23 15:50",
   "ket_thuc": "",
@@ -415,7 +415,18 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "mwq0iwcj",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "ThanhVững",
+    "luc": "16:01",
+    "loi": [],
+    "treo": 8,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": false
+   }
+  ]
  },
  "khadoan1608": {
   "st": "",
