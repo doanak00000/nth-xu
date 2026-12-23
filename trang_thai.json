@@ -455,6 +455,21 @@
     "treo_lai_luc": "",
     "het_to": false,
     "ke_day": false
+   },
+   {
+    "ten": "DiêmBảoKỳ",
+    "luc": "16:52",
+    "loi": [
+     "chụp ảnh: failed",
+     "mộng hoa lục: failed",
+     "lỗi hao_cam (không mở được bảng Hoạt động): failed",
+     "dừng (không mở được bảng Hoạt động): failed"
+    ],
+    "treo": null,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": false,
+    "ke_day": false
    }
   ]
  },
