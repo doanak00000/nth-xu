@@ -322,7 +322,7 @@
  },
  "doanmy1608": {
   "st": "chay",
-  "nv": 3,
+  "nv": 4,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-23 12:58",
   "ket_thuc": "",
@@ -362,6 +362,16 @@
     "luc": "13:26",
     "loi": [],
     "treo": 4,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "WHITE",
+    "luc": "13:36",
+    "loi": [],
+    "treo": 6,
     "treo_lai": null,
     "treo_lai_luc": "",
     "het_to": true,
