@@ -475,7 +475,7 @@
  },
  "khadoan1608": {
   "st": "chay",
-  "nv": 2,
+  "nv": 3,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-23 17:13",
   "ket_thuc": "",
@@ -503,6 +503,16 @@
    {
     "ten": "Lâm Mỳ Mỳ",
     "luc": "17:31",
+    "loi": [],
+    "treo": 1,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   },
+   {
+    "ten": "Lâm My",
+    "luc": "17:37",
     "loi": [],
     "treo": 1,
     "treo_lai": null,
