@@ -6,7 +6,7 @@
  },
  "doangia1011": {
   "st": "chay",
-  "nv": 0,
+  "nv": 1,
   "may": "[MuMu 1] Android Device-1",
   "bat_dau": "2026-12-23 08:49",
   "ket_thuc": "",
@@ -20,7 +20,18 @@
   "treo_gio": false,
   "treo_ngay": "",
   "lenh_gio_treo": "",
-  "nhan_vat": []
+  "nhan_vat": [
+   {
+    "ten": "DoRy",
+    "luc": "08:56",
+    "loi": [],
+    "treo": 1,
+    "treo_lai": null,
+    "treo_lai_luc": "",
+    "het_to": true,
+    "ke_day": false
+   }
+  ]
  },
  "doanmy1011": {
   "st": "",
